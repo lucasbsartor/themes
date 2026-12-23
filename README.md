@@ -14,12 +14,30 @@ In T3 Code, the panels and buttons keep the stock theme's shapes and spacing, so
 
 ### Install
 
-| App | How |
-| --- | --- |
-| [T3 Code](https://github.com/pingdotgg/t3code) | Copy [`blood/t3-code.json`](blood/t3-code.json), then paste it into Settings → Themes → Add theme |
-| [Zed](https://zed.dev) | Save [`blood/zed.json`](blood/zed.json) as `~/.config/zed/themes/blood.json`, then pick Blood Dark or Blood Light in the theme selector |
+**[T3 Code](https://github.com/pingdotgg/t3code):** copy [`blood/t3-code.json`](blood/t3-code.json), then paste it into Settings → Appearance → Add theme. Saving it in the themes folder by hand works too, but T3 Code then skips the code colors.
 
-Import the T3 Code file through Settings. Saving it in the themes folder by hand works too, but T3 Code then skips the code colors.
+**[Zed](https://zed.dev):** save [`blood/zed.json`](blood/zed.json) as `~/.config/zed/themes/blood.json`, then pick Blood Dark or Blood Light in the theme selector.
+
+**[Ghostty](https://ghostty.org):** copy the files in [`blood/ghostty`](blood/ghostty) to `~/.config/ghostty/themes`, then add this to your config to follow the system's light or dark mode:
+
+```
+theme = light:Blood Light,dark:Blood
+```
+
+**[Omarchy](https://omarchy.org) 4.6:** run these from a clone of this repository.
+
+```sh
+cp -r blood/omarchy ~/.config/omarchy/themes/blood
+omarchy theme set blood
+```
+
+Omarchy colors everything else from the same palette, including T3 Code, Neovim and the lock screen.
+
+![A NASA photo of the moon printed in red dots](blood/omarchy/backgrounds/1-blood-moon.png)
+
+![Eleven moons from an eclipse, one of them red](blood/omarchy/backgrounds/2-one-red.jpg)
+
+Both wallpapers are made from photos of the March 2025 eclipse by NASA/Jordan Cochran ([1](https://images.nasa.gov/details/GRC-2025-C-01607), [2](https://images.nasa.gov/details/GRC-2025-C-01605)).
 
 ### Colors
 
@@ -34,7 +52,7 @@ Import the T3 Code file through Settings. Saving it in the themes folder by hand
 
 The code colors follow Blood's website. The main red is slightly brighter than theirs, so black text on it is easier to read.
 
-This is a fan theme. It isn't affiliated with Anomaly.
+This is a fan theme. It isn't affiliated with Anomaly or NASA.
 
 ## License
 
