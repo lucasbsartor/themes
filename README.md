@@ -19,7 +19,7 @@ In T3 Code, the panels and buttons keep the stock theme's shapes and spacing, so
 | [T3 Code](https://github.com/pingdotgg/t3code) | Copy [`blood/t3-code.json`](blood/t3-code.json), then paste it into Settings → Themes → Add theme |
 | [Zed](https://zed.dev) | Save [`blood/zed.json`](blood/zed.json) as `~/.config/zed/themes/blood.json`, then pick Blood Dark or Blood Light in the theme selector |
 
-T3 Code picks its own colors for highlighted code, so the red keywords are only in Zed.
+Import the T3 Code file through Settings. Saving it in the themes folder by hand works too, but T3 Code then skips the code colors.
 
 ### Colors
 
