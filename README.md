@@ -10,7 +10,7 @@ Near-black, bone white and one red, after the [Blood programming language](https
 
 ![Blood in T3 Code, light](blood/t3-code-light.png)
 
-In T3 Code, the panels and buttons keep the stock theme's shapes and spacing, so they should keep up as the app changes. The ink only goes on the page: stamped headings, brushed underlines, hatched quotes and a heartbeat for a divider. Rest your mouse on one of your own messages for three seconds.
+In T3 Code, the panels and buttons keep the stock theme's shapes and spacing, so they should keep up as the app changes. Replies get a little ink, and the more often something shows up, the quieter it is: section headings get a brushed underline, lists stay gray, and the full red stamp is saved for a top-level heading. Rest your mouse on one of your own messages for three seconds.
 
 ### Install
 
