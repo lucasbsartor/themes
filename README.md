@@ -10,7 +10,7 @@ Near-black, bone white and one red, after the [Blood programming language](https
 
 ![Blood in T3 Code, light](blood/t3-code-light.png)
 
-In T3 Code, rest your mouse on one of your own messages for three seconds.
+In T3 Code, Blood keeps the stock theme's shapes, spacing and layers and only changes the colors, so it should keep up as the app changes. Rest your mouse on one of your own messages for three seconds.
 
 ### Install
 
@@ -25,8 +25,8 @@ T3 Code picks its own colors for highlighted code, so the red keywords are only 
 
 | | Dark | Light |
 | --- | --- | --- |
-| Background | `#090909` | `#f7f4ee` |
-| Text | `#dedede` | `#1c1917` |
+| Background | `#090909` | `#fcfaf7` |
+| Text | `#f0f0f0` | `#1c1917` |
 | Red | `#e62a45` | `#e62a45` |
 | Keywords | `#f23652` | `#c01530` |
 | Strings and numbers | `#d1bc8c` | `#755600` |
