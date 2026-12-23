@@ -187,7 +187,7 @@
             "color": "#dedede"
           },
           "emphasis": {
-            "color": "#dedede",
+            "color": "#e8d9b0",
             "font_style": "italic"
           },
           "emphasis.strong": {
@@ -211,10 +211,10 @@
             "color": "#ffffff"
           },
           "link_text": {
-            "color": "#ffffff"
+            "color": "#d1bc8c"
           },
           "link_uri": {
-            "color": "#f23652"
+            "color": "#8f8a84"
           },
           "namespace": {
             "color": "#a8a195"
@@ -247,11 +247,14 @@
           "punctuation.delimiter": {
             "color": "#827d77"
           },
+          "punctuation.embedded": {
+            "color": "#7f7a74"
+          },
           "punctuation.list_marker": {
-            "color": "#f23652"
+            "color": "#827d77"
           },
           "punctuation.markup": {
-            "color": "#f23652"
+            "color": "#827d77"
           },
           "punctuation.special": {
             "color": "#f23652"
@@ -261,6 +264,9 @@
           },
           "selector.pseudo": {
             "color": "#f23652"
+          },
+          "strikethrough": {
+            "color": "#7f7a74"
           },
           "string": {
             "color": "#d1bc8c"
@@ -284,7 +290,7 @@
             "color": "#d1bc8c"
           },
           "title": {
-            "color": "#ffffff",
+            "color": "#f23652",
             "font_weight": 700
           },
           "type": {
@@ -495,7 +501,7 @@
             "color": "#26221f"
           },
           "emphasis": {
-            "color": "#26221f",
+            "color": "#5c4400",
             "font_style": "italic"
           },
           "emphasis.strong": {
@@ -519,10 +525,10 @@
             "color": "#000000"
           },
           "link_text": {
-            "color": "#000000"
+            "color": "#755600"
           },
           "link_uri": {
-            "color": "#c01530"
+            "color": "#746b61"
           },
           "namespace": {
             "color": "#6b6255"
@@ -555,11 +561,14 @@
           "punctuation.delimiter": {
             "color": "#746b61"
           },
+          "punctuation.embedded": {
+            "color": "#746b61"
+          },
           "punctuation.list_marker": {
-            "color": "#c01530"
+            "color": "#746b61"
           },
           "punctuation.markup": {
-            "color": "#c01530"
+            "color": "#746b61"
           },
           "punctuation.special": {
             "color": "#c01530"
@@ -569,6 +578,9 @@
           },
           "selector.pseudo": {
             "color": "#c01530"
+          },
+          "strikethrough": {
+            "color": "#746b61"
           },
           "string": {
             "color": "#755600"
@@ -592,7 +604,7 @@
             "color": "#755600"
           },
           "title": {
-            "color": "#000000",
+            "color": "#c01530",
             "font_weight": 700
           },
           "type": {
